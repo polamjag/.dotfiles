@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "git": {
+    "diff_base": "default_branch"
+  },
   "languages": {
     "Markdown": {
       "show_whitespaces": "all",
@@ -27,11 +30,11 @@
     "option_as_meta": true,
   },
   "git_panel": {
-    "folder_icons": false,
+    "folder_indicator": "chevron",
     "file_icons": true,
   },
   "outline_panel": {
-    "folder_icons": false,
+    "folder_indicator": "chevron"
   },
   "file_finder": {
     "file_icons": true,
@@ -75,12 +78,12 @@
   ],
 
   "project_panel": {
+    "folder_indicator": "chevron",
     "hide_root": false,
     "scrollbar": {
       "horizontal_scroll": false,
     },
     "bold_folder_labels": false,
-    "folder_icons": false,
     "file_icons": true,
     "entry_spacing": "standard",
     "hide_gitignore": true,
@@ -134,6 +137,9 @@
       "editor.highlighted_line.background": "#111111FF",
       "panel.overlay_background": "#111111FF",
       "panel.overlay_hover": "#000200FF",
+      "search.match_background": "#ff00aa31",
+      "search.active_match_background": "#ff00ffff",
     },
   },
+  "auto_update": false,
 }
