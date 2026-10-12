@@ -1,0 +1,40 @@
+# Herdr configuration adapted from skel/tmux.conf.
+onboarding = false
+
+[theme]
+name = "terminal"
+
+[theme.custom]
+accent = "#008000"
+
+[keys]
+# Keep tmux's C-] prefix.
+prefix = "ctrl+]"
+
+# Pane navigation and cycling.
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+cycle_pane_next = "prefix+ctrl+o"
+
+# Window navigation and creation.
+previous_tab = "prefix+ctrl+p"
+next_tab = "prefix+ctrl+n"
+new_tab = ["prefix+c", "prefix+ctrl+c"]
+close_tab = "prefix+ctrl+x"
+
+# Pane/window actions.
+close_pane = "prefix+ctrl+z"
+resize_pane_left = "prefix+ctrl+shift+h"
+resize_pane_down = "prefix+ctrl+shift+j"
+resize_pane_up = "prefix+ctrl+shift+k"
+resize_pane_right = "prefix+ctrl+shift+l"
+workspace_picker = "prefix+ctrl+s"
+
+[ui]
+mouse_capture = true
+tab_bar_right = [
+  { type = "hostname" },
+  { type = "datetime", format = "%y-%m-%d %a %H:%M" },
+]
