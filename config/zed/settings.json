@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "git": {
+    "diff_base": "default_branch"
+  },
   "languages": {
     "Markdown": {
       "show_whitespaces": "all",
@@ -134,6 +137,9 @@
       "editor.highlighted_line.background": "#111111FF",
       "panel.overlay_background": "#111111FF",
       "panel.overlay_hover": "#000200FF",
+      "search.match_background": "#ff00aa31",
+      "search.active_match_background": "#ff00ffff",
     },
   },
+  "auto_update": false,
 }
