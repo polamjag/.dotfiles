@@ -27,11 +27,11 @@
     "option_as_meta": true,
   },
   "git_panel": {
-    "folder_icons": false,
+    "folder_indicator": "chevron",
     "file_icons": true,
   },
   "outline_panel": {
-    "folder_icons": false,
+    "folder_indicator": "chevron"
   },
   "file_finder": {
     "file_icons": true,
@@ -75,12 +75,12 @@
   ],
 
   "project_panel": {
+    "folder_indicator": "chevron",
     "hide_root": false,
     "scrollbar": {
       "horizontal_scroll": false,
     },
     "bold_folder_labels": false,
-    "folder_icons": false,
     "file_icons": true,
     "entry_spacing": "standard",
     "hide_gitignore": true,
