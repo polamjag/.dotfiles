@@ -46,5 +46,11 @@ defaults write -g NSAutoFillHeuristicControllerEnabled -bool FALSE
 defaults write com.apple.dt.Xcode NSUserKeyEquivalents -dict-add 'Quit Xcode' '@~Q'
 defaults write com.apple.Music NSUserKeyEquivalents -dict-add 'Show Artist in Library' '@$~L'
 
+defaults write com.apple.loginwindow TALLogoutSavesState -bool false
+defaults write com.apple.loginwindow LoginwindowLaunchesRelaunchApps -bool false
+
+# show cmd+tab app switcher in display with dock
+defaults write com.apple.dock appswitcher-dock-display -bool true
+
 killall Dock
 killall SystemUIServer
