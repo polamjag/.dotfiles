@@ -142,4 +142,5 @@
     },
   },
   "auto_update": false,
+  "file_scan_exclusions": ["**/.git", "**/.claude/worktrees", "**/node_modules"],
 }
